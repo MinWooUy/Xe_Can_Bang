@@ -1,0 +1,10 @@
+18:14:45 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25048	    472	   3208	  28728	   7038	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+
+18:14:46 Build Finished. 0 errors, 0 warnings. (took 781ms)
+

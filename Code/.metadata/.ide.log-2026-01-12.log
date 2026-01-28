@@ -1,0 +1,6 @@
+2026-01-12 07:08:47,001 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 7:08:46.879 ERROR Chromium process exit code: -2,147,483,645
+2026-01-12 07:08:47,080 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-01-12 07:08:47,093 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 7:08:47.085 ERROR Crash dump dir: C:\Users\Windows 10 Pro Nvme\AppData\Local\JxBrowser\7.39.2\CrashReports
+2026-01-12 07:08:47,094 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-01-12 07:08:47,143 [ERROR] WebApp:398 - JxBrowser engine crashed! Exit code: -2147483645
+2026-01-12 11:13:09,115 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

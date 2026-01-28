@@ -1,0 +1,1097 @@
+17:25:43 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:25:48 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:34:47 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21048	    464	   2152	  23664	   5c70	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:34:54 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21048	    464	   2152	  23664	   5c70	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:41:05 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:41:13 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:41:36 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:41:56 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:42:01 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:47:00 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:55:34 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21056	    464	   2152	  23672	   5c78	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:55:41 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21056	    464	   2152	  23672	   5c78	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:56:34 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21056	    464	   2152	  23672	   5c78	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:57:21 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21056	    464	   2152	  23672	   5c78	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:57:32 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21056	    464	   2152	  23672	   5c78	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:58:23 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:58:32 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:59:12 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:04:28 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:04:35 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21040	    464	   2152	  23656	   5c68	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:15:55 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:16:02 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:27:04 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:27:14 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:27:54 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:28:24 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21024	    464	   2152	  23640	   5c58	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+20:40:53 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+20:41:38 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+20:47:55 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+20:49:02 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+20:49:34 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+20:49:38 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21128	    464	   2152	  23744	   5cc0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+15:35:01 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  21192	    464	   2152	  23808	   5d00	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:07:34 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c:70:11: error: 'I' undeclared here (not in a function)
+   70 | float P = I = D = Kp = Ki = Kd = 0; float outputPID = 0;
+      |           ^
+../Src/main.c:70:15: error: 'D' undeclared here (not in a function)
+   70 | float P = I = D = Kp = Ki = Kd = 0; float outputPID = 0;
+      |               ^
+../Src/main.c:70:19: error: 'Kp' undeclared here (not in a function)
+   70 | float P = I = D = Kp = Ki = Kd = 0; float outputPID = 0;
+      |                   ^~
+../Src/main.c:70:24: error: 'Ki' undeclared here (not in a function)
+   70 | float P = I = D = Kp = Ki = Kd = 0; float outputPID = 0;
+      |                        ^~
+../Src/main.c:70:29: error: 'Kd' undeclared here (not in a function)
+   70 | float P = I = D = Kp = Ki = Kd = 0; float outputPID = 0;
+      |                             ^~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:08:15 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23600	    472	   2200	  26272	   66a0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:17:08 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'Timer4_Init_5ms':
+../Src/main.c:143:28: warning: unused variable 'pTim4DierRegAddr' [-Wunused-variable]
+  143 |         volatile uint32_t *pTim4DierRegAddr = (uint32_t*)TIM4_DIER_REG_ADDR;
+      |                            ^~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23616	    472	   2200	  26288	   66b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:22:09 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23632	    472	   2200	  26304	   66c0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:23:03 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23632	    472	   2200	  26304	   66c0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:24:31 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:641:9: warning: implicit declaration of function 'initialise_monitor_handles' [-Wimplicit-function-declaration]
+  641 |         initialise_monitor_handles();
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23264	    472	   2200	  25936	   6550	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:24:49 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23032	    472	   2184	  25688	   6458	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+10:25:20 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23032	    472	   2184	  25688	   6458	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+10:26:27 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23032	    472	   2184	  25688	   6458	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+14:52:11 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23032	    472	   2184	  25688	   6458	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+14:53:12 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23304	    472	   2184	  25960	   6568	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+14:53:53 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23304	    472	   2184	  25960	   6568	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+14:54:19 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23304	    472	   2184	  25960	   6568	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+15:04:18 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23392	    472	   2184	  26048	   65c0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+15:04:24 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23392	    472	   2184	  26048	   65c0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+15:05:13 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23392	    472	   2184	  26048	   65c0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:21:45 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:21:59 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:22:18 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:22:39 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:23:12 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:24:43 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:742:9: warning: implicit declaration of function 'Music_StarWars' [-Wimplicit-function-declaration]
+  742 |         Music_StarWars();
+      |         ^~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130/tools/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Src/main.o: in function `main':
+D:/KHTN/Project/[7]Xe_can_bang/Code/XeCanBang/Debug/../Src/main.c:742: undefined reference to `Music_StarWars'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:63: XeCanBang.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:24:58 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:25:09 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:26:15 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:26:25 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:27:26 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:27:59 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23376	    472	   2184	  26032	   65b0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:28:41 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23440	    472	   2184	  26096	   65f0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:28:54 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23440	    472	   2184	  26096	   65f0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:36:31 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:689:9: warning: implicit declaration of function 'Music_Nokia' [-Wimplicit-function-declaration]
+  689 |         Music_Nokia();
+      |         ^~~~~~~~~~~
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130/tools/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Src/main.o: in function `main':
+D:/KHTN/Project/[7]Xe_can_bang/Code/XeCanBang/Debug/../Src/main.c:689: undefined reference to `Music_Nokia'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:63: XeCanBang.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:36:42 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23344	    472	   2184	  26000	   6590	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:36:52 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23344	    472	   2184	  26000	   6590	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+16:51:08 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:725:25: error: 'outputPwm' undeclared (first use in this function); did you mean 'outputPID'?
+  725 |                         outputPwm = CompensateDeadzone((int)outputPID);
+      |                         ^~~~~~~~~
+      |                         outputPID
+../Src/main.c:725:25: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c:711:15: warning: unused variable 'old_Ay' [-Wunused-variable]
+  711 |         float old_Ay = 0; // Biến lưu giá trị cũ để vẽ khi cần
+      |               ^~~~~~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:51:35 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:25: error: 'outputPwm' undeclared (first use in this function); did you mean 'outputPID'?
+  724 |                         outputPwm = CompensateDeadzone((int)outputPID);
+      |                         ^~~~~~~~~
+      |                         outputPID
+../Src/main.c:724:25: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:52:43 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:25: error: 'outputPwm' undeclared (first use in this function); did you mean 'outputPID'?
+  724 |                         outputPwm = CompensateDeadzone((int)outputPID);
+      |                         ^~~~~~~~~
+      |                         outputPID
+../Src/main.c:724:25: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:52:55 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:41: warning: implicit declaration of function 'Compensate_Deadzone'; did you mean 'CompensateDeadzone'? [-Wimplicit-function-declaration]
+  724 |                         int outputPWM = Compensate_Deadzone((int)outputPID);
+      |                                         ^~~~~~~~~~~~~~~~~~~
+      |                                         CompensateDeadzone
+../Src/main.c:731:47: error: 'outputPwm' undeclared (first use in this function); did you mean 'outputPWM'?
+  731 |                                 Motor_Control(outputPwm, outputPwm);
+      |                                               ^~~~~~~~~
+      |                                               outputPWM
+../Src/main.c:731:47: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c:724:29: warning: unused variable 'outputPWM' [-Wunused-variable]
+  724 |                         int outputPWM = Compensate_Deadzone((int)outputPID);
+      |                             ^~~~~~~~~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:53:13 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:45: warning: implicit declaration of function 'Compensate_Deadzone'; did you mean 'CompensateDeadzone'? [-Wimplicit-function-declaration]
+  724 |                         int16_t outputPWM = Compensate_Deadzone((int)outputPID);
+      |                                             ^~~~~~~~~~~~~~~~~~~
+      |                                             CompensateDeadzone
+../Src/main.c:731:47: error: 'outputPwm' undeclared (first use in this function); did you mean 'outputPWM'?
+  731 |                                 Motor_Control(outputPwm, outputPwm);
+      |                                               ^~~~~~~~~
+      |                                               outputPWM
+../Src/main.c:731:47: note: each undeclared identifier is reported only once for each function it appears in
+../Src/main.c:724:33: warning: unused variable 'outputPWM' [-Wunused-variable]
+  724 |                         int16_t outputPWM = Compensate_Deadzone((int)outputPID);
+      |                                 ^~~~~~~~~
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:53:44 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:45: warning: implicit declaration of function 'Compensate_Deadzone'; did you mean 'CompensateDeadzone'? [-Wimplicit-function-declaration]
+  724 |                         int16_t outputPWM = Compensate_Deadzone((int)outputPID);
+      |                                             ^~~~~~~~~~~~~~~~~~~
+      |                                             CompensateDeadzone
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130/tools/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Src/main.o: in function `main':
+D:/KHTN/Project/[7]Xe_can_bang/Code/XeCanBang/Debug/../Src/main.c:724: undefined reference to `Compensate_Deadzone'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:63: XeCanBang.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:54:09 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:724:45: warning: implicit declaration of function 'Compensate_Deadzone'; did you mean 'CompensateDeadzone'? [-Wimplicit-function-declaration]
+  724 |                         int16_t outputPWM = Compensate_Deadzone((int16_t)outputPID);
+      |                                             ^~~~~~~~~~~~~~~~~~~
+      |                                             CompensateDeadzone
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+C:/ST/STM32CubeIDE_1.17.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.1.0.202410251130/tools/bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/bin/ld.exe: ./Src/main.o: in function `main':
+D:/KHTN/Project/[7]Xe_can_bang/Code/XeCanBang/Debug/../Src/main.c:724: undefined reference to `Compensate_Deadzone'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:63: XeCanBang.elf] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+16:54:40 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+16:54:47 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23416	    472	   2184	  26072	   65d8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:21:14 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'SH1106_UpdateScreen':
+../Src/main.c:669:32: error: 'j' undeclared (first use in this function)
+  669 |                 for(int i = 0; j < 128; j+=16){
+      |                                ^
+../Src/main.c:669:32: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+17:21:40 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24128	    472	   3208	  27808	   6ca0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:21:47 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24128	    472	   3208	  27808	   6ca0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:24:49 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24128	    472	   3208	  27808	   6ca0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:24:59 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24128	    472	   3208	  27808	   6ca0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:25:52 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:26:10 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:26:49 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:27:18 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:27:22 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:28:43 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:28:49 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:31:07 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:31:13 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24136	    472	   3208	  27816	   6ca8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:33:47 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24144	    472	   3208	  27824	   6cb0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:34:08 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24144	    472	   3208	  27824	   6cb0	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+17:35:45 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24200	    472	   3208	  27880	   6ce8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+17:35:57 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24200	    472	   3208	  27880	   6ce8	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:01:25 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c: In function 'DrawAngryEye':
+../Src/main.c:762:55: error: lvalue required as left operand of assignment
+  762 |                                 if(x == p_xc + 2 && y = p_yc - 2) SH1106_DrawPixel(x, y, 1);
+      |                                                       ^
+make: *** [Src/subdir.mk:22: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+18:01:41 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  24872	    472	   3208	  28552	   6f88	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:01:47 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  24872	    472	   3208	  28552	   6f88	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:09:18 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  25000	    472	   3208	  28680	   7008	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:09:25 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25000	    472	   3208	  28680	   7008	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:11:46 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  25080	    472	   3208	  28760	   7058	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:12:02 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  25080	    472	   3208	  28760	   7058	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:12:09 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25080	    472	   3208	  28760	   7058	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:13:23 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  25080	    472	   3208	  28760	   7058	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:13:52 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25080	    472	   3208	  28760	   7058	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+18:14:39 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F1 -DSTM32F103C8Tx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "XeCanBang.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\KHTN\Project\[7]Xe_can_bang\Code\XeCanBang\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="XeCanBang.map" -Wl,--gc-sections -static -specs=rdimon.specs -lc -lrdimon -u _printf_float --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: XeCanBang.elf
+ 
+arm-none-eabi-size  XeCanBang.elf 
+arm-none-eabi-objdump -h -S XeCanBang.elf  > "XeCanBang.list"
+   text	   data	    bss	    dec	    hex	filename
+  25048	    472	   3208	  28728	   7038	XeCanBang.elf
+Finished building: default.size.stdout
+ 
+Finished building: XeCanBang.list
+ 
+18:14:45 **** Incremental Build of configuration Debug for project XeCanBang ****
+make -j8 all 
+arm-none-eabi-size  XeCanBang.elf 
+   text	   data	    bss	    dec	    hex	filename
+  25048	    472	   3208	  28728	   7038	XeCanBang.elf
+Finished building: default.size.stdout
+ 

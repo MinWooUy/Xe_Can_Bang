@@ -1,0 +1,12 @@
+2026-01-15 10:25:31,316 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 10:25:31,334 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 10:25:31,336 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 10:26:29,131 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 10:26:29,134 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 10:26:29,136 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-01-15 11:46:27,788 [INFO] WebApp:187 - Connection restablished
+2026-01-15 11:46:35,043 [INFO] WebApp:190 - Connection lost
+2026-01-15 11:46:36,414 [INFO] WebApp:187 - Connection restablished
+2026-01-15 16:18:22,617 [INFO] WebApp:190 - Connection lost
+2026-01-15 16:18:23,188 [INFO] WebApp:187 - Connection restablished
+2026-01-15 18:38:19,337 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
